@@ -1,4 +1,4 @@
-FROM quay.io/keycloak/keycloak:26.8.2 as builder
+FROM quay.io/keycloak/keycloak:26.8.3 as builder
 FROM registry.access.redhat.com/ubi9-minimal
 COPY --from=builder /opt/keycloak/ /opt/keycloak/
 # Replace vulnerable Jackson databind and align Jackson core with version 2.21.8.
