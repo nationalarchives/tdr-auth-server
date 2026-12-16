@@ -4,7 +4,7 @@ object Dependencies {
   private val keycloakVersion = "26.8.2"
   private val circeVersion = "0.14.17"
   private val awsSdkVersion = "2.59.16"
-  private val nettyVersion = "4.2.21.Final"
+  private val nettyVersion = "4.2.22.Final"
   private val jacksonVersion = "2.23.1"
   
   lazy val awsSecretsManager = "com.amazonaws.secretsmanager" % "aws-secretsmanager-caching-java" % "2.2.1"
