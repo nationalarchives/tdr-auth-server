@@ -5,7 +5,7 @@ object Dependencies {
   private val circeVersion = "0.14.17"
   private val awsSdkVersion = "2.59.16"
   private val nettyVersion = "4.2.21.Final"
-  private val jacksonVersion = "2.23.0"
+  private val jacksonVersion = "2.23.1"
   
   lazy val awsSecretsManager = "com.amazonaws.secretsmanager" % "aws-secretsmanager-caching-java" % "2.2.1"
   lazy val awsUtils: ModuleID = "uk.gov.nationalarchives" %% "tdr-aws-utils" % "0.1.55"
