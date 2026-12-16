@@ -1,7 +1,7 @@
 import sbt._
 
 object Dependencies {
-  private val keycloakVersion = "26.8.2"
+  private val keycloakVersion = "26.8.3"
   private val circeVersion = "0.14.17"
   private val awsSdkVersion = "2.59.16"
   private val nettyVersion = "4.2.22.Final"
