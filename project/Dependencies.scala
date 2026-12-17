@@ -1,10 +1,12 @@
 import sbt._
 
 object Dependencies {
-  private val keycloakVersion = "26.8.2"
+  private val keycloakVersion = "26.8.3"
   private val circeVersion = "0.14.17"
-  private val awsSdkVersion = "2.59.16"
-  private val nettyVersion = "4.2.21.Final"
+  private val awsSdkVersion = "2.61.1"
+  //Pin netty to this version due to Keycloak 26.8.3 using Quarkus 3.40.2, 
+  //whose BOM specifies this version for Netty
+  private val nettyVersion = "4.1.140.Final"
   private val jacksonVersion = "2.23.0"
   
   lazy val awsSecretsManager = "com.amazonaws.secretsmanager" % "aws-secretsmanager-caching-java" % "2.2.1"
@@ -19,8 +21,8 @@ object Dependencies {
   lazy val keycloakServerSpi: ModuleID = "org.keycloak" % "keycloak-server-spi" % keycloakVersion % "provided"
   lazy val mockito: ModuleID = "org.mockito" %% "mockito-scala" % "2.2.4"
   lazy val notifyJavaClient: ModuleID = "uk.gov.service.notify" % "notifications-java-client" % "6.2.1-RELEASE" 
-  lazy val quarkusCredentials = "io.quarkus" % "quarkus-credentials" % "4.0.1"
-  lazy val rds = "software.amazon.awssdk" % "rds" % "2.59.16"
+  lazy val quarkusCredentials = "io.quarkus" % "quarkus-credentials" % "4.0.2.1"
+  lazy val rds = "software.amazon.awssdk" % "rds" % "2.61.1"
   lazy val scalaCache = "com.github.cb372" %% "scalacache-caffeine" % "0.28.0"
   lazy val scalaTest: ModuleID = "org.scalatest" %% "scalatest" % "3.2.20"
   lazy val snsSdk = "software.amazon.awssdk" % "sns" % awsSdkVersion
