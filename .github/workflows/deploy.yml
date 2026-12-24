@@ -25,7 +25,7 @@ jobs:
     permissions:
       id-token: write
       contents: write
-    uses: nationalarchives/tdr-github-actions/.github/workflows/ecs_deploy.yml@4b2753940019ebbed38030f1aca49f0eb123a45e # v0.0.55
+    uses: nationalarchives/tdr-github-actions/.github/workflows/ecs_deploy.yml@f309d6765bda2d6320c581fb66563685daf65645 # v0.0.57
     with:
       service: keycloak
       image-name: auth-server
@@ -45,7 +45,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Configure AWS credentials from management account
-        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           role-to-assume: arn:aws:iam::${{ secrets.MANAGEMENT_ACCOUNT }}:role/TDRGithubActionsRoleMgmt
           aws-region: eu-west-2
